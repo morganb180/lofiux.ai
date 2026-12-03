@@ -8,28 +8,32 @@
 <meta name="theme-color" content="#eef3f8">
 <link rel="icon" href="favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="canonical" href="/">
+<link rel="canonical" href="https://lofiux.ai/">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://lofiux.ai/">
+<meta property="og:site_name" content="Lofi">
 <meta property="og:title" content="Lofi: a whiteboard in your pocket, for you and your agents">
 <meta property="og:description" content="Sketch an app idea with your thumb, or say it and watch your agent draw. Free on iPhone. Join the TestFlight beta.">
-<meta property="og:image" content="og.png">
+<meta property="og:image" content="https://lofiux.ai/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="A phone showing a wireframe being drawn piece by piece, next to the words: A whiteboard in your pocket, for you and your agents.">
+<meta property="og:image:alt" content="The Lofi icon and the words: A whiteboard in your pocket, for you and your agents, next to a two-screen wireframe.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Lofi: a whiteboard in your pocket, for you and your agents">
 <meta name="twitter:description" content="Sketch an app idea with your thumb, or say it and watch your agent draw. Free on iPhone.">
-<meta name="twitter:image" content="og.png">
+<meta name="twitter:image" content="https://lofiux.ai/og.png">
+<meta name="twitter:image:alt" content="The Lofi icon and the words: A whiteboard in your pocket, for you and your agents, next to a two-screen wireframe.">
 <link rel="preload" href="fonts/architects-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
+<noscript><style>.shot{opacity:1}</style></noscript>
 </head>
 <body>
 <a class="skip" href="#signup-top">Skip to the sign-up</a>
 
 <header class="top">
   <a class="brand" href="./" aria-label="Lofi, home">
-    <span class="brand-word">Lofi</span>
-    <img class="brand-icon" src="icon.png" alt="" width="44" height="44" hidden onload="this.hidden=false;this.previousElementSibling.hidden=true">
+    <img class="brand-icon" src="icon.png" alt="" width="44" height="44">
+    <span class="brand-word" aria-hidden="true">Lofi</span>
   </a>
 </header>
 
@@ -41,16 +45,16 @@
       <div id="signup-top" class="signup-wrap">
           <form class="signup" data-signup="hero" novalidate>
             <label class="sr" for="email-a">Email address</label>
-            <div class="field pencil pencil-bar"><input id="email-a" name="email" type="email" inputmode="email" autocomplete="email" placeholder="you@example.com" required></div>
+            <div class="field pencil pencil-bar"><input id="email-a" aria-describedby="msg-a" name="email" type="email" inputmode="email" autocomplete="email" placeholder="you@example.com" required></div>
             <button class="btn pencil pencil-bar" type="submit"><span>Get the beta</span></button>
             <div class="trap" aria-hidden="true"><label>Leave this empty <input name="website" type="text" tabindex="-1" autocomplete="off"></label></div>
-            <p class="msg" role="status" aria-live="polite"></p>
+            <p class="msg" id="msg-a" role="status" aria-live="polite"></p>
           </form>
       </div>
     </div>
     <div class="hero-visual">
       <div class="device pencil pencil-card" >
-        <div class="device-screen" id="hero-board" role="img" aria-label="A phone screen being drawn piece by piece. A small blue agent dot moves to each spot, a header, a picker, a heading and a list appear, then a second screen shows up with an arrow linking the two."><noscript><img src="og.png" alt="A wireframe of an AI chat app" width="1200" height="630"></noscript></div>
+        <div class="device-screen" id="hero-board" role="img" aria-label="A phone screen being drawn piece by piece. A small blue agent dot moves to each spot, a header, a picker, a heading and a list appear, then a second screen shows up with an arrow linking the two."><!--pre:hero--><img class="static-board" src="static/hero.svg" alt="" decoding="async" fetchpriority="high"><!--/pre--></div>
       </div>
       <p class="scribble-hint" aria-hidden="true"><svg viewBox="0 0 40 30" width="40" height="30"><path d="M4 28C10 22 8 10 20 6M20 6L12 5M20 6L19 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Go on, scribble on it</p>
     </div>
@@ -59,7 +63,7 @@
   <section class="demos" aria-label="How it works">
     <article class="demo">
       <h2 class="demo-title">Sketch with your thumb.</h2>
-      <div class="demo-visual pencil pencil-card"><div class="demo-screen" id="demo-thumb" role="img" aria-label="A thumb drops pieces onto a phone screen one at a time, building a profile page."></div></div>
+      <div class="demo-visual pencil pencil-card"><div class="demo-screen" id="demo-thumb" role="img" aria-label="A thumb drops pieces onto a phone screen one at a time, building a profile page."><!--pre:thumb--><noscript><img class="static-board" src="static/thumb.svg" alt=""></noscript><!--/pre--></div></div>
     </article>
     <article class="demo">
       <h2 class="demo-title">Or let your agent draw.</h2>
@@ -67,25 +71,25 @@
         <code>claude mcp add --transport http lofi &lt;your board link&gt;</code>
         <button type="button" class="copy" data-copy="claude mcp add --transport http lofi &lt;your board link&gt;" aria-label="Copy the connect command"><span class="copy-label">Copy</span></button>
       </div>
-      <div class="demo-visual pencil pencil-card"><div class="demo-screen" id="demo-agent" role="img" aria-label="A blue agent dot draws a video channel screen piece by piece."></div></div>
+      <div class="demo-visual pencil pencil-card"><div class="demo-screen" id="demo-agent" role="img" aria-label="A blue agent dot draws a video channel screen piece by piece."><!--pre:agent--><noscript><img class="static-board" src="static/agent.svg" alt=""></noscript><!--/pre--></div></div>
     </article>
     <article class="demo">
       <h2 class="demo-title">Scribble first, wireframe after.</h2>
-      <div class="demo-visual pencil pencil-card"><div class="demo-screen" id="demo-wb" role="img" aria-label="A hand-drawn scribble of a shop screen turns into a clean wireframe."></div></div>
+      <div class="demo-visual pencil pencil-card"><div class="demo-screen" id="demo-wb" role="img" aria-label="A hand-drawn scribble of a shop screen turns into a clean wireframe."><!--pre:wb--><noscript><img class="static-board" src="static/wb.svg" alt=""></noscript><!--/pre--></div></div>
     </article>
   </section>
 
   <section class="examples-sec" aria-labelledby="ex-h">
     <h2 id="ex-h" class="section-title">Start from an example</h2>
     <ul class="examples" id="examples">
-          <li data-ex="ai-chat"><div class="shot"></div><span class="ex-name">AI chat</span></li>
-          <li data-ex="video-channel"><div class="shot"></div><span class="ex-name">Video channel</span></li>
-          <li data-ex="photo-feed"><div class="shot"></div><span class="ex-name">Photo feed</span></li>
-          <li data-ex="short-video"><div class="shot"></div><span class="ex-name">Short video</span></li>
-          <li data-ex="messaging"><div class="shot"></div><span class="ex-name">Messaging</span></li>
-          <li data-ex="shop"><div class="shot"></div><span class="ex-name">Shop</span></li>
-          <li data-ex="dashboard"><div class="shot"></div><span class="ex-name">Dashboard</span></li>
-          <li data-ex="sign-up"><div class="shot"></div><span class="ex-name">Sign-up</span></li>
+          <li data-ex="ai-chat"><div class="shot"><!--pre:ex-ai-chat--><noscript><img class="static-board" src="static/ex-ai-chat.svg" alt="" loading="lazy"></noscript><!--/pre--></div><span class="ex-name">AI chat</span></li>
+          <li data-ex="video-channel"><div class="shot"><!--pre:ex-video-channel--><noscript><img class="static-board" src="static/ex-video-channel.svg" alt="" loading="lazy"></noscript><!--/pre--></div><span class="ex-name">Video channel</span></li>
+          <li data-ex="photo-feed"><div class="shot"><!--pre:ex-photo-feed--><noscript><img class="static-board" src="static/ex-photo-feed.svg" alt="" loading="lazy"></noscript><!--/pre--></div><span class="ex-name">Photo feed</span></li>
+          <li data-ex="short-video"><div class="shot"><!--pre:ex-short-video--><noscript><img class="static-board" src="static/ex-short-video.svg" alt="" loading="lazy"></noscript><!--/pre--></div><span class="ex-name">Short video</span></li>
+          <li data-ex="messaging"><div class="shot"><!--pre:ex-messaging--><noscript><img class="static-board" src="static/ex-messaging.svg" alt="" loading="lazy"></noscript><!--/pre--></div><span class="ex-name">Messaging</span></li>
+          <li data-ex="shop"><div class="shot"><!--pre:ex-shop--><noscript><img class="static-board" src="static/ex-shop.svg" alt="" loading="lazy"></noscript><!--/pre--></div><span class="ex-name">Shop</span></li>
+          <li data-ex="dashboard" class="wide"><div class="shot"><!--pre:ex-dashboard--><noscript><img class="static-board" src="static/ex-dashboard.svg" alt="" loading="lazy"></noscript><!--/pre--></div><span class="ex-name">Dashboard</span></li>
+          <li data-ex="sign-up"><div class="shot"><!--pre:ex-sign-up--><noscript><img class="static-board" src="static/ex-sign-up.svg" alt="" loading="lazy"></noscript><!--/pre--></div><span class="ex-name">Sign-up</span></li>
     </ul>
   </section>
 
@@ -104,10 +108,10 @@
   <section class="again" aria-label="Sign up">
           <form class="signup" data-signup="footer" novalidate>
             <label class="sr" for="email-b">Email address</label>
-            <div class="field pencil pencil-bar"><input id="email-b" name="email" type="email" inputmode="email" autocomplete="email" placeholder="you@example.com" required></div>
+            <div class="field pencil pencil-bar"><input id="email-b" aria-describedby="msg-b" name="email" type="email" inputmode="email" autocomplete="email" placeholder="you@example.com" required></div>
             <button class="btn pencil pencil-bar" type="submit"><span>Get the beta</span></button>
             <div class="trap" aria-hidden="true"><label>Leave this empty <input name="website" type="text" tabindex="-1" autocomplete="off"></label></div>
-            <p class="msg" role="status" aria-live="polite"></p>
+            <p class="msg" id="msg-b" role="status" aria-live="polite"></p>
           </form>
   </section>
 </main>
